@@ -16,12 +16,12 @@ build:
 
 requirements:
   build:
-    - gnuconfig  # [unix]
     - {{ compiler('c') }}
     - {{ stdlib('c') }}
     - make
     - m4
     - pkgconf
+    - gnuconfig
   host:
     - libxcb
     - xorg-xproto
