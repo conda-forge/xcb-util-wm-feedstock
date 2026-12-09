@@ -21,7 +21,7 @@ requirements:
     - {{ stdlib('c') }}
     - make
     - m4
-    - pkg-config
+    - pkgconf
   host:
     - libxcb
     - xorg-xproto
